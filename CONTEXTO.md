@@ -83,8 +83,9 @@ se tomó la opción recomendada.
 - `./build.sh test`: 96 pruebas automáticas en verde. Plan manual PM-01 a PM-20 en SPEC §8.
 - `./build.sh bench`: resultados reales en ARQUITECTURA §7 (Apple M4, JVM 27).
 - `./build.sh docs`: JavaDoc sin errores.
-- Releases en GitHub con el `.jar` y su SHA-256: `v1.0.0` (entrega inicial) y `v1.1.0`
-  (selección de vehículos por búsqueda y tolerancia al error humano).
+- Releases en GitHub con el `.jar` y su SHA-256: `v1.0.0` (entrega inicial), `v1.1.0`
+  (selección de vehículos por búsqueda y tolerancia al error humano) y `v1.2.0` (catálogo de
+  marcas y modelos, y confirmación de toda coincidencia parcial).
 - Informe de entrega: `docs/informe/informe.html`. El PDF se arma con
   `ALUMNO_DNI=... ALUMNO_LEGAJO=... docs/informe/generar.sh` en `dist/entrega/`; el DNI y el
   legajo no se versionan porque el repositorio es público.
