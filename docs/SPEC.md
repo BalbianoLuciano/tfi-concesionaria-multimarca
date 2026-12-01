@@ -495,9 +495,9 @@ java -Dconcesionaria.dir=/tmp/demo -jar dist/concesionaria.jar
 | PM-02 | En la clave, escribir `corta`. | ✗ en rojo con la regla (8 o más, letras y números) y "Te quedan 2 intentos". |
 | PM-03 | Vehículos › Listar stock. | Encabezado con usuario, rol y fecha; tabla alineada, números a la derecha con puntos de miles; "0 km" en verde. |
 | PM-04 | En el listado: F › Tipo › Camioneta; O › Precio de mayor a menor; L. | El filtro activo se describe arriba; L vuelve a "Disponibles". |
-| PM-05 | Registrar una moto usada con año `dos mil`, luego `1989`, luego `2022`; patente `AB123CD`, luego `123ABC`. | Cada error dice qué se esperaba con un ejemplo; al tercer error del mismo campo se cancela el registro. |
+| PM-05 | Registrar una moto usada con año `dos mil`, luego `1989`, luego `2022`; patente `AB123CD`, luego `123ABC`. | Cada error dice qué se esperaba con un ejemplo; al tercer error del mismo campo pregunta si seguir con ese campo. |
 | PM-06 | En cualquier campo del registro, escribir `:q`. | "Se canceló el registro." y vuelve al menú sin guardar nada. |
-| PM-07 | Ventas › Vender › `corolla`, comprador válido, confirmar. | Desglose antes de confirmar; comprobante con número, fecha, vendedor y precio final. |
+| PM-07 | Ventas › Vender › `corolla`, Enter para confirmar el vehículo, comprador válido, confirmar. | Desglose antes de confirmar; comprobante con número, fecha, vendedor y precio final. |
 | PM-08 | Intentar vender otra vez el mismo vehículo. | No aparece entre los disponibles; con su código, el error explica que ya está vendido. |
 | PM-09 | Reportes › Stock por tipo y estado › E. | Gráfico de barras con █ y ░; se crea el `.txt` en `/tmp/demo` sin códigos de color. |
 | PM-10 | Usuarios › Nuevo usuario con rol Vendedor. Cerrar sesión (C) y entrar con él. | El menú solo muestra Vehículos, Ventas y Cambiar mi clave. |
@@ -507,7 +507,7 @@ java -Dconcesionaria.dir=/tmp/demo -jar dist/concesionaria.jar
 | PM-14 | Registrar un vehículo y, sin salir, cerrar con Ctrl+C. Volver a abrir. | El vehículo sigue ahí (se guardó al confirmar; el shutdown hook cubre lo pendiente). |
 | PM-15 | Con el programa cerrado, truncar `/tmp/demo/datos.ser` (`: > /tmp/demo/datos.ser`) y abrir. | Aviso en amarillo: se recuperó la copia anterior; queda `datos.ser.corrupto`. |
 | PM-16 | `java -jar dist/concesionaria.jar < /dev/null`. | Sale con "Hasta luego." sin excepciones (fin de entrada). |
-| PM-17 | Registrar un auto escribiendo `auto`, `usado`, `toyta`, `rojo`, `85.000 km`, `ab.123.cd`, `sedan` y `4 puertas`; en el año, tres errores seguidos. | Acepta todo; sugiere "¿Quisiste decir Toyota?"; tras el tercer error en el año pregunta "¿Seguir con «Año»?" y, con Enter, sigue sin perder lo cargado. |
+| PM-17 | Registrar un auto escribiendo `auto` (confirmar con Enter), `usado`, `toyta`, `rojo`, `85.000 km`, `ab.123.cd`, `sedan` y `4 puertas`; en el año, tres errores seguidos. | Acepta todo; sugiere "¿Quisiste decir Toyota?"; tras el tercer error en el año pregunta "¿Seguir con «Año»?" y, con Enter, sigue sin perder lo cargado. |
 | PM-18 | Registrar un auto Toyota escribiendo en el modelo `korola`; después, como vendedor, escribir un modelo que no existe. | "¿Quisiste decir Corolla?"; con `s` sigue. Al vendedor no le ofrece crear el modelo: le indica pedírselo al administrador. |
 | PM-19 | En el alta de un auto 0 km escribir `t` en la marca y después `t` en el modelo. | Marca: "¿Toyota? (S/n)" y con Enter sigue. Modelo: "Ningún modelo de Toyota empieza con «t»" y la lista numerada de los 7; no elige nada solo. |
 | PM-20 | En el alta, elegir Toyota y en el modelo apretar `L`; repetir escribiendo `corolla`. | Con `L` aparece la lista numerada de los modelos de Toyota de ese tipo; escribiendo `corolla` se toma directo ("→ Corolla"). En Marca, `L` lista las marcas. |

@@ -1,8 +1,8 @@
 # Trazabilidad
 
 Cada requisito del [enunciado](ENUNCIADO.md) y dónde se cumple. Las rutas de clases son
-relativas a `src/ar/edu/utn/frre/concesionaria/`. Cuando el código exista, la columna
-"Prueba" apunta al grupo que lo verifica.
+relativas a `src/ar/edu/utn/frre/concesionaria/`. La columna "Prueba"
+apunta al grupo que lo verifica.
 
 ## Requisitos del enunciado
 

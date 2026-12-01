@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 362" width="498" height="362">
+<defs><clipPath id="v"><rect width="498" height="362" rx="11"/></clipPath></defs>
+<g clip-path="url(#v)">
+<rect width="498" height="362" fill="#15181d"/>
+<rect width="498" height="38" fill="#262a30"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="249.0" y="23.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" fill="#a9adb3" text-anchor="middle">java -jar concesionaria.jar</text>
+<line x1="0" y1="38" x2="498" y2="38" stroke="#000" stroke-opacity=".4"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+<text x="29.8" y="69" fill="#7d848e">Paso 2 de 4 ·</text>
+<text x="139.4" y="69" fill="#5ac8fa" font-weight="700">Datos generales</text>
+<text x="45.5" y="87" fill="#7d848e">Escribí la marca, o pedí la lista:</text>
+<text x="69.0" y="105" fill="#d6d9de" font-weight="700">L</text>
+<text x="92.5" y="105" fill="#d6d9de">Listar marcas</text>
+<text x="209.9" y="105" fill="#7d848e">27 fabrican automóviles</text>
+<text x="29.8" y="123" fill="#d6d9de" font-weight="700">Marca ›</text>
+<text x="92.5" y="123" fill="#d6d9de">t</text>
+<text x="29.8" y="159" fill="#d6d9de" font-weight="700">¿Toyota? (S/n) ›</text>
+<text x="45.5" y="195" fill="#7d848e">Escribí el modelo, o pedí la lista:</text>
+<text x="69.0" y="213" fill="#d6d9de" font-weight="700">L</text>
+<text x="92.5" y="213" fill="#d6d9de">Listar modelos de Toyota</text>
+<text x="296.1" y="213" fill="#7d848e">7 automóviles</text>
+<text x="29.8" y="231" fill="#d6d9de" font-weight="700">Modelo ›</text>
+<text x="100.3" y="231" fill="#d6d9de">t</text>
+<text x="29.8" y="249" fill="#7d848e">Ningún modelo de Toyota empieza con &quot;t&quot;. Estos son los 7:</text>
+<text x="45.5" y="267" fill="#d6d9de">1</text>
+<text x="69.0" y="267" fill="#d6d9de">Camry</text>
+<text x="155.1" y="267" fill="#d6d9de">2</text>
+<text x="178.6" y="267" fill="#d6d9de">Corolla</text>
+<text x="264.7" y="267" fill="#d6d9de">3</text>
+<text x="288.2" y="267" fill="#d6d9de">Etios</text>
+<text x="45.5" y="285" fill="#d6d9de">4</text>
+<text x="69.0" y="285" fill="#d6d9de">GR Yaris</text>
+<text x="155.1" y="285" fill="#d6d9de">5</text>
+<text x="178.6" y="285" fill="#d6d9de">GR86</text>
+<text x="264.7" y="285" fill="#d6d9de">6</text>
+<text x="288.2" y="285" fill="#d6d9de">Prius</text>
+<text x="45.5" y="303" fill="#d6d9de">7</text>
+<text x="69.0" y="303" fill="#d6d9de">Yaris</text>
+<text x="29.8" y="321" fill="#7d848e">Escribí el número, o el nombre si no está en la lista.</text>
+<text x="29.8" y="339" fill="#d6d9de" font-weight="700">Modelo ›</text>
+</g></g></svg>
